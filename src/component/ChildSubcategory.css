@@ -1,0 +1,15 @@
+.card-box {
+  padding: 1.5rem;
+  border: 1px solid #dee2e6;
+  border-radius: 0.5rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.card-box:hover {
+  border: 2px solid black; /* Bootstrap's green */
+  box-shadow: 0 4px 12px rgba(0, 128, 0, 0.2);
+  transform: translateY(-2px);
+}

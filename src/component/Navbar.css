@@ -1,0 +1,73 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    position: relative;
+    border-bottom: 2px solid #e0e0e0;
+  }
+  
+  /* Desktop Search Bar */
+  .search-bar {
+    display: flex;
+    align-items: center;
+    border: 1px solid #e0e0e0;
+    padding: 5px 20px;
+    border-radius: 30px;
+    background-color: #fff;
+    width: 500px;
+  }
+  
+  .search-bar input {
+    border: none;
+    outline: none;
+    width: 100%;
+    padding: 8px;
+    font-size: 1rem;
+  }
+  
+  /* Mobile Search Icon */
+  .mobile-search-icon {
+    font-size: 1.5rem;
+    cursor: pointer;
+    display: none; /* Hidden by default */
+  }
+  
+  /* Mobile Search Bar */
+  .mobile-search-bar {
+    position: absolute;
+    top: 60px;
+    left: 10px;
+    right: 10px;
+    background-color: white;
+    border-radius: 30px;
+    border: 1px solid #e0e0e0;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    z-index: 1000;
+  }
+  .mobile-search-icon{
+    display: none !important;
+  }
+  nav{
+    padding: 15px !important;
+    padding-left: 5px !important;
+  }
+  
+  /* Media Query: Hide search bar on mobile & show icon */
+  @media screen and (max-width: 768px) {
+    .search-bar {
+      display: none !important; /* Hide search bar on mobile */
+    }
+
+      .hide-mobile {
+    display: none !important;
+  }
+
+    .mobile-search-icon {
+      display: block !important; /* Show search icon on mobile */
+    }
+  }
+  
+  
